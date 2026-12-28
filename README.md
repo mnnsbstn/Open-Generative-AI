@@ -1,9 +1,14 @@
 # Open Generative AI — Unrestricted Open-Source Alternative to AI Video Platforms
 
+**Generate images and videos in your browser or on your desktop.**<br>
+Choose from 600+ models across 14 studios. The desktop app can also run supported models locally.
+
+[![View on GitHub](https://img.shields.io/badge/View_on-GitHub-181717?logo=github&logoColor=white)](https://github.com/mnnsbstn/Open-Generative-AI)
+[![GitHub Stars](https://img.shields.io/github/stars/mnnsbstn/Open-Generative-AI?style=social&label=Stars)](https://github.com/mnnsbstn/Open-Generative-AI/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/mnnsbstn/Open-Generative-AI?style=social&label=Fork)](https://github.com/mnnsbstn/Open-Generative-AI/forks)
+[![MIT License](https://img.shields.io/github/license/mnnsbstn/Open-Generative-AI?color=409c51)](LICENSE)
+
 [![Powered by MuAPI](https://img.shields.io/badge/Powered%20by-MuAPI-6366f1?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0tMSAxNHYtNGgtMnYtMmg0djZoLTJ6bTAtOFY2aDJ2MmgtMnoiLz48L3N2Zz4=)](https://muapi.ai?utm_source=github&utm_medium=badge&utm_campaign=open-generative-ai)
-
-
-> **The free, open-source alternative to AI Video Platforms.** Generate AI images and videos using 600+ state-of-the-art models across 14 studios — no content filters, no closed ecosystem, no subscription fees.
 
 **Community:** Join [Discord](https://discord.com/invite/zpnuBRXhKg) for discussions and support
 
